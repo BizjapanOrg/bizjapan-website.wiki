@@ -1,11 +1,14 @@
-# How to initially commit to a branch
+# How to initially commit to a new branch
 
+Save the newest code from the file server(or, Github).
 `git pull -u origin master`
 
-From next time, you can just `git pull`
+> From next time, you can just do this.
+`git pull`
 
 Fix conflict on your favorite editor. 
 
+Let's commit to a new branch! 
 ```
 git checkout -b "Any name of a branch you want to create"
 git add -A
@@ -13,10 +16,11 @@ git commit -m "Any commit message"
 git push origin "The branch name you want to commit to"
 ```
 
-pull request
+You have to send a pull request to let the administrator(or your project leader) know your task is done.
+Pull request explained by photo:
 ![PULL REQUEST](https://gyazo.com/1b8f27aebe1a5b4ea4e7ce503a667ff1)
 
-Wait until your merge request is accepted.
+Wait until your merge request is accepted. Well done! You have officially confirmed your initial commit🎉
 
 # Tips when you FAIL
 
