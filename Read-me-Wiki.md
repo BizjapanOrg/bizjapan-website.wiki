@@ -4,6 +4,8 @@ Welcome to the Bizjapan-Website developers wiki!
 
 1. Request @takumi_kuroyanagi to add you as a member of @BizjapanOrg Github Organization. In such case, tell him your Github account by addressing him username, email address, or profile url.
 
+Takumi, you can add people from [here](https://github.com/orgs/BizjapanOrg/people).
+
 2. Visit [Environment Setup Document](https://github.com/hirkame/Bizjapan-Website/wiki/Environment-Setup) to set up git, connecting Github to your PC.
 
 # Git 
