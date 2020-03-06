@@ -17,8 +17,9 @@ git push origin "The branch name you want to commit to"
 ```
 
 You have to send a pull request to let the administrator(or your project leader) know your task is done.
-Pull request explained by photo:
-![PULL REQUEST](https://gyazo.com/1b8f27aebe1a5b4ea4e7ce503a667ff1)
+How? It uses GUI and it's easy when you learn it!
+[Creating a pull request
+](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request)
 
 Wait until your merge request is accepted. Well done! You have officially confirmed your initial commit🎉
 
