@@ -12,3 +12,6 @@ Takumi, you can add people using Bizjapan tech team account from [here](https://
 
 To commit your file changes, visit [How to initially commit to a new branch
 ](https://github.com/BizjapanOrg/bizjapan-website/wiki/How-to-initially-commit-to-a-new-branch).
+
+# Development
+Read [READ ME](https://github.com/BizjapanOrg/bizjapan-website/blob/master/README.md) for more info.
