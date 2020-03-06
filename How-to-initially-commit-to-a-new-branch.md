@@ -25,7 +25,11 @@ Wait until your merge request is accepted. Well done! You have officially confir
 # Tips when you FAIL
 
 Undo commit, also undo your local changes.
-`git reset --hard`
+```
+git reset --hard
+```
 
 Undo commit, don't undo your local changes.
-`git reset --soft`
+```
+git reset --soft
+```
