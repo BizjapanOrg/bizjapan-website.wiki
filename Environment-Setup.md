@@ -9,7 +9,7 @@ Please follow the instructions below.
 
 Mac users: Terminal, [Iterm](https://www.iterm2.com/)
 
-Windows users: Command propmpt, [else](https://qiita.com/Ted-HM/items/9a60f6fcf74bbd79a904)
+Windows users: Command prompt, [else](https://qiita.com/Ted-HM/items/9a60f6fcf74bbd79a904)
 
 2. Go to your directory, enter this command to enter directory you want to add *Bizjapan-Website* to.
 
