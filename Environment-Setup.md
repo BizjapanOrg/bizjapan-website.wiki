@@ -54,7 +54,8 @@ If the message below appeared, success!
 
 6. Clone remote repository to local repository.
 
-```git clone git@github.com:BizjapanOrg/bizjapan-website.git
+```
+git clone git@github.com:BizjapanOrg/bizjapan-website.git
 cd Bizjapan-Website
 git remote add origin git@github.com:BizjapanOrg/bizjapan-website.git
 ```
