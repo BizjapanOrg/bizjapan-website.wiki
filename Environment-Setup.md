@@ -56,7 +56,11 @@ If the message below appeared, success!
 
 ```
 git clone git@github.com:BizjapanOrg/bizjapan-website.git
-cd Bizjapan-Website
+```
+
+Go to your repository.
+
+```
 git remote add origin git@github.com:BizjapanOrg/bizjapan-website.git
 ```
 
