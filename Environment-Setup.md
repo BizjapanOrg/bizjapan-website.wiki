@@ -13,7 +13,7 @@ Windows users: Command prompt, [else](https://qiita.com/Ted-HM/items/9a60f6fcf74
 
 2. Go to your directory, enter this command to enter directory you want to add *Bizjapan-Website* to.
 
-`cd [Repositry-name]`
+`cd [Repositry name of your choice]`
 
 3. Github setups
 
@@ -69,7 +69,7 @@ Set HEAD to your directory
 
 ```git init
 git commit --allow-empty -m "first commit"
-git push origin master
+git push origin [The same repositry name you chose]
 ```
 
 [Gitの最初のコミットは空コミットにしよう](https://qiita.com/NorsteinBekkler/items/b2418cd5e14a52189d19)
